@@ -1,0 +1,1 @@
+HI, In this wiki i have installed github desktop and webstorm.I created a repository named Web Mobile-2020 summer.And i also created a two folders source(index.html) and documentation in which screenshots of the installation and creation of repository is kept.
