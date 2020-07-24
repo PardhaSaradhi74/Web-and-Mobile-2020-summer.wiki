@@ -30,6 +30,9 @@ Create a Medical AssistantApplication in the following steps.
 
  8.When the user asks the following questions, appropriate answers should be given: 
 
+IMPLEMENTATION:
+In the following icp i did the speech to text and text to speech application.When we open the app it should say hello and some of the other todo tasks.
+
 ![](https://raw.githubusercontent.com/PardhaSaradhi74/Web-and-Mobile-2020-summer/master/mobile%20icp6/documentation/1.PNG)
 
 ![](https://raw.githubusercontent.com/PardhaSaradhi74/Web-and-Mobile-2020-summer/master/mobile%20icp6/documentation/2.PNG)
